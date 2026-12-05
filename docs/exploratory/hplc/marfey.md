@@ -62,7 +62,7 @@ marey 試薬がアミノ酸の1級アミノ基と反応し、ジアステレオ�
 
 - 使用カラム：Ar-Ⅱ
 - 溶液：A flow 0.1 M 酢酸アンモニウム水溶液, B flow 100% MeCN
-- グラジエント条件：start (20% B flow) → 50 min (50% B flow)
+- グラジエント条件：start (20% B flow) → 45 min (50% B flow)
 - マス検出条件：negative
 
 > **Note**
