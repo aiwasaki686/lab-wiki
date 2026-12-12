@@ -1,6 +1,6 @@
 ---
-title: 分取
-parent: exploratory
+title: 分液
+parent: 天然物探索全般
 has_children: true
 nav_order: 30
 ---
