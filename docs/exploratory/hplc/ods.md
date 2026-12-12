@@ -1,7 +1,7 @@
 ---
 title: ODS操作方法
 nav_order: 40
-parent: 天然物探索関連
+parent: 天然物探索全般
 ---
 
 # ODS操作方法
