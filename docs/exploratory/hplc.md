@@ -7,13 +7,13 @@ has_children: true
 
 ## LC関連
 
-- [HPLC分析](docs/exploratory/hplc_analysis.md)
-- [山田研分析](docs/exploratory/hplc_Yamada.md)
-- [HPLC分取](docs/exploratory/hplc_prep.md)
-- [中圧使い方（順相）](docs/exploratory/normalphase.md)
-- [中圧使い方（逆相）](docs/exploratory/reversedphase.md)
-- [LCMS分析](docs/exploratory/LCMS.md)
-- [CHIRALPAK MA+](docs/exploratory/CHIRALPAK_MA+.md)
-- [アミノ酸分析条件](docs/exploratory/aminosann_analysis.md)
-- [Marfey法](docs/exploratory/marfey.md)
+- [HPLC分析](hplc/hplc_analysis.md)
+- [山田研分析](hplc/hplc_Yamada.md)
+- [HPLC分取](hplc/hplc_prep.md)
+- [中圧使い方（順相）](hplc/normalphase.md)
+- [中圧使い方（逆相）](hplc/reversedphase.md)
+- [LCMS分析](hplc/LCMS.md)
+- [CHIRALPAK MA+](hplc/CHIRALPAK_MA+.md)
+- [アミノ酸分析条件](hplc/aminosann_analysis.md)
+- [Marfey法](hplc/marfey.md)
 
