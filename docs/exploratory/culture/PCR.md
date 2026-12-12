@@ -1,6 +1,6 @@
 ---
 title: 細菌のPCR実験プロトコル
-parent: exploratory
+parent: 細菌培養関連
 nav_order: 1070
 ---
 
