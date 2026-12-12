@@ -1,6 +1,6 @@
 ---
 title: 微生物培地作製マニュアル（液体培地編）
-parent: exploratory
+parent: 細菌培養関連
 nav_order: 1090
 ---
 
