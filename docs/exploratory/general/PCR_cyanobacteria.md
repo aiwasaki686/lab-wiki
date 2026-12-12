@@ -1,6 +1,6 @@
 ---
 title: シアノバクテリアのPCR実験プロトコル
-parent: exploratory
+parent: 天然物探索全般
 nav_order: 80
 ---
 
