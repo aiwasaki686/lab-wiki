@@ -1,6 +1,6 @@
 ---
 title: 凍結乾燥
-parent: 天然物探索関連
+parent: 天然物探索全般
 nav_order: 60
 ---
 # 凍結乾燥機の使用方法
