@@ -1,6 +1,6 @@
 ---
 title: 振とう機使用方法
-parent: exploratory
+parent: 細菌培養関連
 nav_order: 1060
 ---
 
